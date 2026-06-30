@@ -106,7 +106,7 @@ curl -X POST http://localhost:5000/api/extractions \
   -F "file=@materi.pdf"
 ```
 
-## 🧩 Penjelasan Algoritma (untuk Ownership ke Dosen)
+## 🧩 Penjelasan Algoritma
 
 Lokasi: `backend/src/services/extraction.service.js`
 
