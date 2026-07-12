@@ -83,6 +83,11 @@ vercel
 Set environment variable `VITE_API_BASE_URL` = URL backend Vercel lo + `/api`
 (contoh: `https://nama-backend.vercel.app/api`)
 
+## 🌐 Live Demo
+
+- **Frontend**: https://content-extraction-synth-frontend.vercel.app
+- **Backend API**: https://backend-nu-teal-29.vercel.app
+
 ## 📡 API Endpoints
 
 | Method | Endpoint                | Deskripsi                                  |
@@ -124,5 +129,6 @@ dipanggil.
 
 ## 👥 Tim
 
-Dikembangkan untuk Tugas Besar "Engineering an Agentic Edutech Platform" — modul
-**Content Extraction Synth**.
+Arwis Hilal Ramadhan - 411231003
+Michael Marshall - 411231188
+Charis Yoga Mahendra - 411231190
