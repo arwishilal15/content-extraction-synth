@@ -129,6 +129,6 @@ dipanggil.
 
 ## 👥 Tim
 
-Arwis Hilal Ramadhan - 411231003
-Michael Marshall - 411231188
+Arwis Hilal Ramadhan - 411231003 |
+Michael Marshall - 411231188 |
 Charis Yoga Mahendra - 411231190
